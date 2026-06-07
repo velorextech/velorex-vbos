@@ -1,0 +1,6 @@
+{
+  "name": "VBOS - Velorex Business Operating System",
+  "description": "An AI-powered business operator designed to help businesses grow revenue, reduce costs, automate operations, and scale efficiently.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
